@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Marshmallow
+marshmallow
+marshmallow-sqlalchemy
+Flask-Limiter
+Flask-Caching
+Flask-Cors
+PyJWT
+python-dotenv
+Werkzeug
+requests
